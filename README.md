@@ -171,7 +171,11 @@ Hudobný prehrávač pre **Android, iPhone a Linux** s podporou offline počúva
 | 1.8 | Ekvalizér, priestorový zvuk 8D, vyhľadávanie v knižnici | vydané |
 | 1.10 | Nový názov, 32 českých rádií, delenie podľa krajín | vydané |
 | 1.12 – 1.18 | Aktualizácia systému | vydané |
-| **1.19** | Video, nová domovská stránka, aktualizácie vo všetkých jazykoch, bezpečnosť | **aktuálna** |
+| 1.19 | Video, nová domovská stránka, aktualizácie vo všetkých jazykoch, bezpečnosť | vydané |
+| 1.20 – 1.21 | Aktualizácia systému (nový yt-dlp) | vydané |
+| 1.22 – 1.23 | Widget na plochu, Android Auto, aktualizácia priamo v aplikácii | vydané |
+| 1.24 | Alexia Music aj pre iPhone / iPad a Steam Deck / Linux | vydané |
+| **1.25** | Steam Deck / Linux: yt-dlp sa sťahuje a aktualizuje sám, opravené prehrávanie | **aktuálna** |
 
 ---
 
