@@ -130,7 +130,8 @@ Hudobný prehrávač pre **Android, iPhone a Linux** s podporou offline počúva
 ### Aktualizácie
 - ✅ Aplikácia sama zistí novú verziu
 - ✅ Ponuka aktualizácie s popisom zmien (v jazyku aplikácie) a veľkosťou
-- ✅ Nová verzia sa stiahne cez prehliadač – aplikácia nepotrebuje oprávnenie inštalovať aplikácie
+- ✅ Klepneš na Aktualizovať – nová verzia sa **stiahne a nainštaluje sama** priamo v aplikácii
+- ✅ Prvýkrát treba povoliť „Inštalovať neznáme aplikácie“, od Androidu 12 ďalšie aktualizácie bez potvrdzovania
 - ✅ Okno sa zobrazí len ak je dostupná novšia verzia
 - ✅ Tlačidlo Preskočiť – verzia sa už viac neponúka
 - ✅ Nová verzia sa zostaví sama každé ráno, ak je čo vydávať
@@ -192,7 +193,7 @@ Hudobný prehrávač pre **Android, iPhone a Linux** s podporou offline počúva
 3. Ak sa objaví upozornenie, povoľ **inštaláciu z tohto zdroja**
 4. Ťukni na **Inštalovať**
 
-> Ďalšie aktualizácie ti aplikácia ponúkne sama – stiahne ich prehliadač, potom ich len otvoríš a nainštaluješ. Stiahnuté skladby, knižnica ani playlisty sa pritom nestratia.
+> Ďalšie aktualizácie ti aplikácia ponúkne sama – klepneš na Aktualizovať a nová verzia sa stiahne a nainštaluje priamo v aplikácii. Stiahnuté skladby, knižnica ani playlisty sa pritom nestratia.
 
 ### 🎮 Inštalácia na Steam Deck / Linux
 
