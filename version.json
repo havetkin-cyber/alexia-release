@@ -1,15 +1,15 @@
 {
-  "versionCode": 25,
-  "versionName": "1.25",
-  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.25/AlexiaMusic-v1.25.apk",
-  "changelog": "Linux / SteamOS: oprava – appka si sama stiahne yt-dlp a aktualizuje ho pri každom štarte, priložený ffmpeg sa dá spustiť (hudba a video hrajú aj na Steam Decku). Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
+  "versionCode": 26,
+  "versionName": "1.26",
+  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.26/AlexiaMusic-v1.26.apk",
+  "changelog": "iPhone: YouTubeKit aktualizovaný na verziu 0.4.11. Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
   "changelog_i18n": {
-    "sk": "Linux / SteamOS: oprava – appka si sama stiahne yt-dlp a aktualizuje ho pri každom štarte, priložený ffmpeg sa dá spustiť (hudba a video hrajú aj na Steam Decku). Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
-    "en": "Linux / SteamOS: fix – the app downloads yt-dlp by itself and updates it on every start, the bundled ffmpeg now runs (music and video play on Steam Deck too). Download engine yt-dlp updated to version 2026.11.23. Improvements and bug fixes.",
-    "de": "Linux / SteamOS: Korrektur – die App lädt yt-dlp selbst herunter und aktualisiert es bei jedem Start, das mitgelieferte ffmpeg läuft jetzt (Musik und Video auch auf dem Steam Deck). Download-Engine yt-dlp auf Version 2026.11.23 aktualisiert. Verbesserungen und Fehlerbehebungen.",
-    "hu": "Linux / SteamOS: javítás – az alkalmazás magától letölti a yt-dlp-t és minden indításkor frissíti, a mellékelt ffmpeg most már fut (zene és videó Steam Decken is). A yt-dlp letöltőmotor frissítve a(z) 2026.11.23 verzióra. Fejlesztések és hibajavítások."
+    "sk": "iPhone: YouTubeKit aktualizovaný na verziu 0.4.11. Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
+    "en": "iPhone: YouTubeKit updated to version 0.4.11. Download engine yt-dlp updated to version 2026.11.23. Improvements and bug fixes.",
+    "de": "iPhone: YouTubeKit auf Version 0.4.11 aktualisiert. Download-Engine yt-dlp auf Version 2026.11.23 aktualisiert. Verbesserungen und Fehlerbehebungen.",
+    "hu": "iPhone: a YouTubeKit frissítve a(z) 0.4.11 verzióra. A yt-dlp letöltőmotor frissítve a(z) 2026.11.23 verzióra. Fejlesztések és hibajavítások."
   },
   "ytDlpVersion": "2026.11.23",
   "sizeMb": "50",
-  "releaseDate": "2026-11-27"
+  "releaseDate": "2026-12-01"
 }
