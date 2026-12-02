@@ -1,15 +1,15 @@
 {
-  "versionCode": 26,
-  "versionName": "1.26",
-  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.26/AlexiaMusic-v1.26.apk",
-  "changelog": "iPhone: YouTubeKit aktualizovaný na verziu 0.4.11. Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
+  "versionCode": 27,
+  "versionName": "1.27",
+  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.27/AlexiaMusic-v1.27.apk",
+  "changelog": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
   "changelog_i18n": {
-    "sk": "iPhone: YouTubeKit aktualizovaný na verziu 0.4.11. Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
-    "en": "iPhone: YouTubeKit updated to version 0.4.11. Download engine yt-dlp updated to version 2026.11.23. Improvements and bug fixes.",
-    "de": "iPhone: YouTubeKit auf Version 0.4.11 aktualisiert. Download-Engine yt-dlp auf Version 2026.11.23 aktualisiert. Verbesserungen und Fehlerbehebungen.",
-    "hu": "iPhone: a YouTubeKit frissítve a(z) 0.4.11 verzióra. A yt-dlp letöltőmotor frissítve a(z) 2026.11.23 verzióra. Fejlesztések és hibajavítások."
+    "sk": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
+    "en": "Download engine yt-dlp updated to version 2026.11.23. Improvements and bug fixes.",
+    "de": "Download-Engine yt-dlp auf Version 2026.11.23 aktualisiert. Verbesserungen und Fehlerbehebungen.",
+    "hu": "A yt-dlp letöltőmotor frissítve a(z) 2026.11.23 verzióra. Fejlesztések és hibajavítások."
   },
   "ytDlpVersion": "2026.11.23",
   "sizeMb": "50",
-  "releaseDate": "2026-12-01"
+  "releaseDate": "2026-12-02"
 }
