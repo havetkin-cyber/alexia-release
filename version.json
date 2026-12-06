@@ -1,15 +1,15 @@
 {
-  "versionCode": 27,
-  "versionName": "1.27",
-  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.27/AlexiaMusic-v1.27.apk",
-  "changelog": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
+  "versionCode": 28,
+  "versionName": "1.28",
+  "apkUrl": "https://github.com/havetkin-cyber/alexia-release/releases/download/v1.28/AlexiaMusic-v1.28.apk",
+  "changelog": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.12.6. Vylepšenia a opravy chýb.",
   "changelog_i18n": {
-    "sk": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.11.23. Vylepšenia a opravy chýb.",
-    "en": "Download engine yt-dlp updated to version 2026.11.23. Improvements and bug fixes.",
-    "de": "Download-Engine yt-dlp auf Version 2026.11.23 aktualisiert. Verbesserungen und Fehlerbehebungen.",
-    "hu": "A yt-dlp letöltőmotor frissítve a(z) 2026.11.23 verzióra. Fejlesztések és hibajavítások."
+    "sk": "Aktualizovaný sťahovací engine yt-dlp na verziu 2026.12.6. Vylepšenia a opravy chýb.",
+    "en": "Download engine yt-dlp updated to version 2026.12.6. Improvements and bug fixes.",
+    "de": "Download-Engine yt-dlp auf Version 2026.12.6 aktualisiert. Verbesserungen und Fehlerbehebungen.",
+    "hu": "A yt-dlp letöltőmotor frissítve a(z) 2026.12.6 verzióra. Fejlesztések és hibajavítások."
   },
-  "ytDlpVersion": "2026.11.23",
+  "ytDlpVersion": "2026.12.6",
   "sizeMb": "50",
-  "releaseDate": "2026-12-02"
+  "releaseDate": "2026-12-06"
 }
